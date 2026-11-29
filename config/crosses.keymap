@@ -40,6 +40,11 @@
             key-positions = <24 35>;
             layers = <0>;
         };
+
+        menu_button {
+            bindings = <&kp K_CMENU>;
+            key-positions = <41 40>;
+        };
     };
 
     behaviors {
