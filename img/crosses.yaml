@@ -232,3 +232,5 @@ combos:
 - p: [24, 35]
   k: CAPSLOCK
   l: [Base]
+- p: [41, 40]
+  k: CMENU
