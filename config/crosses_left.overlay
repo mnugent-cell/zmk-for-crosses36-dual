@@ -1,0 +1,17 @@
+/*
+ * Left-half overrides, applied on top of the shield's crosses_left.overlay.
+ *
+ * Fix: horizontal scrolling on the left trackball was reversed
+ * (rolling left scrolled right). The scroll transform below inverts only
+ * the horizontal wheel (REL_HWHEEL); vertical scrolling is unchanged.
+ */
+
+#include <dt-bindings/zmk/input_transform.h>
+
+&trackball_peripheral_split {
+  input-processors
+    = <&zip_xy_to_scroll_mapper>
+    , <&zip_scroll_transform INPUT_TRANSFORM_X_INVERT>
+    , <&zip_scroll_scaler 1 2>
+    , <&zip_ble_report_rate_limit>;
+};
